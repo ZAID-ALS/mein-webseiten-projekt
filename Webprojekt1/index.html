@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- sorgt dafür, dass die Seite auf Handy richtig skaliert -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Healthy Meals – Start</title>
+
+  <!-- zentrales Stylesheet für das komplette Design -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- JavaScript für das mobile Menü -->
+  <script src="/js/menu.js" defer></script>
+</head>
+
+<body class="home">
+
+<!-- Header: Logo + Navigation -->
+<header class="site-header">
+  <div class="navbar">
+
+    <!-- Logo führt zurück zur Startseite -->
+    <a href="index.html" class="logo">Healthy Meals</a>
+
+    <!-- Button für mobile Navigation (Hamburger-Menü) -->
+    <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
+
+    <!-- Hauptnavigation -->
+    <nav class="nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="./index.html" aria-current="page">Start</a></li>
+        <li><a href="/html/cutting.html">Cutting</a></li>
+        <li><a href="/html/bulking.html">Bulking</a></li>
+        <li><a href="/html/Bestellung.html">Bestellen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hauptbereich der Seite -->
+<main class="home-main">
+
+  <!-- Einleitung / Beschreibung -->
+  <section class="intro" aria-labelledby="intro-title">
+    <h2 id="intro-title">Gesunde Bowls für dein Ziel</h2>
+    <p>Proteinreich, frisch und ohne unnötigen Zucker. Wähle dein Ziel und entdecke passende Gerichte.</p>
+  </section>
+
+  <!-- Auswahl zwischen Cutting und Bulking -->
+  <section class="portals" aria-label="Ziele auswählen">
+
+    <!-- Cutting Portal -->
+    <a class="portal portal--cutting" href="/html/cutting.html">
+      <span class="portal__title">Cutting</span>
+    </a>
+
+    <!-- Bulking Portal -->
+    <a class="portal portal--bulking" href="/html/bulking.html">
+      <span class="portal__title">Bulking</span>
+    </a>
+  </section>
+
+  <!-- Kontaktbereich -->
+  <section id="kontakt" class="contact" aria-labelledby="kontakt-title">
+    <h2 id="kontakt-title">Kontakt</h2>
+    <p>Bestellungen laufen über das Formular. Nach dem Absenden bestätigen wir per WhatsApp oder E-Mail.</p>
+
+    <!-- Link zum Bestellformular -->
+    <p><a class="link-strong" href="/html/Bestellung.html">Zum Bestellformular</a></p>
+  </section>
+
+  <!-- Vorteile / Features -->
+  <section class="features" aria-labelledby="features-title">
+    <h2 id="features-title" class="features__title">Warum Healthy Meals?</h2>
+
+    <div class="features__grid">
+
+      <!-- Vorteil: Zubereitung -->
+      <article class="feature" aria-labelledby="feature-cook">
+        <h3 id="feature-cook" class="feature__heading">Von Köchen zubereitet</h3>
+        <div class="feature__icon">
+          <img src="/bilder/soup.svg" alt="Von Köchen zubereitet">
+        </div>
+      </article>
+
+      <!-- Vorteil: Lieferung -->
+      <article class="feature" aria-labelledby="feature-delivery">
+        <h3 id="feature-delivery" class="feature__heading">Frisch geliefert</h3>
+        <div class="feature__icon">
+          <img src="/bilder/truck.svg" alt="Frisch geliefert">
+        </div>
+      </article>
+
+      <!-- Vorteil: Schnelligkeit -->
+      <article class="feature" aria-labelledby="feature-fast">
+        <h3 id="feature-fast" class="feature__heading">In wenigen Minuten fertig</h3>
+        <div class="feature__icon">
+          <img src="/bilder/bolt.svg" alt="Schnell fertig">
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer" aria-label="Footer">
+  <div class="footer__inner">
+
+    <!-- oberer Bereich mit mehreren Spalten -->
+    <div class="footer__grid">
+
+      <!-- Service -->
+      <section class="footer__col" aria-labelledby="footer-service">
+        <h2 id="footer-service" class="footer__title">Service</h2>
+        <ul class="footer__list">
+          <li><a href="#" class="footer__link">AGB</a></li>
+          <li><a href="#" class="footer__link">Cookies</a></li>
+          <li><a href="#" class="footer__link">Widerrufsbelehrung</a></li>
+          <li><a href="#" class="footer__link">Datenschutz</a></li>
+          <li><a href="#" class="footer__link">Impressum</a></li>
+        </ul>
+      </section>
+
+      <!-- Infos -->
+      <section class="footer__col" aria-labelledby="footer-info">
+        <h2 id="footer-info" class="footer__title">Info</h2>
+        <ul class="footer__list">
+          <li><a href="#" class="footer__link">Versand</a></li>
+          <li><a href="#" class="footer__link">Hilfe & Kontakt</a></li>
+          <li><a href="#" class="footer__link">Kooperationen</a></li>
+          <li><a href="#" class="footer__link">Karriere</a></li>
+          <li><a href="#" class="footer__link">Verträge kündigen</a></li>
+        </ul>
+      </section>
+
+      <!-- Mission -->
+      <section class="footer__col" aria-labelledby="footer-mission">
+        <h2 id="footer-mission" class="footer__title">Unsere Mission</h2>
+        <p class="footer__text">
+          Die passende Ernährung<br>
+          für deine sportlichen Ziele.
+        </p>
+      </section>
+
+      <!-- Hilfe -->
+      <section class="footer__col" aria-labelledby="footer-help">
+        <h2 id="footer-help" class="footer__title">Hilfe & Kontakt</h2>
+        <p class="footer__text">
+          Du brauchst Hilfe oder hast Fragen zu deiner Bestellung?<br>
+          Über unser <strong>Helpcenter</strong> bekommst du schnell Unterstützung.
+        </p>
+      </section>
+    </div>
+
+    <!-- unterer Bereich -->
+    <div class="footer__bottom">
+
+      <!-- Zahlungslogos -->
+      <section class="payments" aria-label="Zahlungsmethoden">
+        <img class="paylogo" src="/bilder/paypal.svg" alt="PayPal">
+        <img class="paylogo" src="/bilder/klarna.svg" alt="Klarna">
+        <img class="paylogo" src="/bilder/googlepay.svg" alt="Google Pay">
+      </section>
+
+      <!-- Copyright -->
+      <p class="copyright">© 2026 Healthy Meals</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
