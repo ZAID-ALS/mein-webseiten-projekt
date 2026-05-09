@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- sorgt dafür, dass die Seite auf mobilen Geräten richtig angezeigt wird -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Healthy Meals – Cutting</title>
+
+  <!-- Haupt-CSS Datei für Layout und Design -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- JavaScript für Navigation (z.B. Menü auf Handy) -->
+  <script src="/js/menu.js" defer></script>
+</head>
+
+<body class="page page--cutting">
+
+<!-- Kopfbereich mit Logo und Navigation -->
+<header class="site-header">
+  <div class="navbar">
+
+    <!-- Logo (führt zur Startseite) -->
+    <a href="/index.html" class="logo">Healthy Meals</a>
+
+    <!-- Button für mobile Menüsteuerung -->
+    <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
+
+    <!-- Navigationsleiste -->
+    <nav class="nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/index.html">Start</a></li>
+        <li><a href="/html/cutting.html" aria-current="page">Cutting</a></li>
+        <li><a href="/html/bulking.html">Bulking</a></li>
+        <li><a href="/html/Bestellung.html">Bestellen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hauptinhalt der Cutting-Seite -->
+<main class="page-main">
+
+  <!-- kleines festes Portal oben links (nur Design/Navigation) -->
+  <a class="mini-portal mini-portal--cutting" href="/html/cutting.html" aria-label="Cutting Portal">
+    <span class="mini-portal__title">Cutting</span>
+  </a>
+
+  <!-- Titel + kurze Beschreibung von Cutting -->
+  <section class="hero" aria-labelledby="cutting-title">
+    <h1 id="cutting-title">Cutting Meals</h1>
+    <p>
+      Gerichte mit Fokus auf <strong>hohes Protein</strong>, <strong>weniger Fett</strong> und
+      <strong>kontrollierte Kalorien</strong>. Ideal für Definition und Gewichtsreduktion.
+    </p>
+  </section>
+
+  <!-- Liste der Gerichte -->
+  <section class="meals" aria-label="Cutting Gerichte">
+
+    <!-- Gericht 1 -->
+    <article class="meal" aria-labelledby="meal-1-title">
+
+      <!-- Bild vom Gericht -->
+      <div class="meal__media">
+        <img src="/bilder/meal-cut-1.jpg" alt="Chicken Bowl (Cutting)">
+      </div>
+
+      <!-- Text + Infos -->
+      <div class="meal__content">
+        <h2 id="meal-1-title">#C1 Chicken Rice Bowl</h2>
+
+        <p>
+          Hähnchenbrust, Reis, Gemüse-Mix, leichte Joghurt-Kräuter-Sauce.
+          Sattmachend, proteinreich und alltagstauglich.
+        </p>
+
+        <!-- Nährwerte -->
+        <table class="nutrition" aria-label="Nährwerte Chicken Rice Bowl">
+          <thead>
+            <tr>
+              <th>Kalorien</th>
+              <th>Protein</th>
+              <th>Kohlenhydrate</th>
+              <th>Fett</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>520 kcal</td>
+              <td>45 g</td>
+              <td>55 g</td>
+              <td>12 g</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Nummer für Bestellung -->
+        <p class="meal__hint">Bestellnummer: <strong>C1</strong></p>
+      </div>
+    </article>
+
+    <!-- Gericht 2 -->
+    <article class="meal" aria-labelledby="meal-2-title">
+
+      <div class="meal__media">
+        <img src="/bilder/meal-cut-2.jpg" alt="Fish Potato Bowl (Cutting)">
+      </div>
+
+      <div class="meal__content">
+        <h2 id="meal-2-title">#C2 Fish Potato Bowl</h2>
+
+        <p>
+          Fischfilet, Kartoffeln, grünes Gemüse, Zitronen-Dressing.
+          Leicht, frisch und perfekt für ein cleanes Essen.
+        </p>
+
+        <!-- Nährwerte -->
+        <table class="nutrition" aria-label="Nährwerte Fish Potato Bowl">
+          <thead>
+            <tr>
+              <th>Kalorien</th>
+              <th>Protein</th>
+              <th>Kohlenhydrate</th>
+              <th>Fett</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>480 kcal</td>
+              <td>40 g</td>
+              <td>48 g</td>
+              <td>10 g</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="meal__hint">Bestellnummer: <strong>C2</strong></p>
+      </div>
+    </article>
+
+    <!-- Gericht 3 -->
+    <article class="meal" aria-labelledby="meal-3-title">
+
+      <div class="meal__media">
+        <img src="/bilder/meal-cut-3.jpg" alt="Beef Pasta Bowl (Cutting)">
+      </div>
+
+      <div class="meal__content">
+        <h2 id="meal-3-title">#C3 Beef Pasta Bowl</h2>
+
+        <p>
+          Mageres Rind, Vollkornnudeln, Tomaten-Gemüse-Sauce.
+          Ausgewogen und ideal, wenn du trotzdem Pasta willst.
+        </p>
+
+        <!-- Nährwerte -->
+        <table class="nutrition" aria-label="Nährwerte Beef Pasta Bowl">
+          <thead>
+            <tr>
+              <th>Kalorien</th>
+              <th>Protein</th>
+              <th>Kohlenhydrate</th>
+              <th>Fett</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>590 kcal</td>
+              <td>42 g</td>
+              <td>62 g</td>
+              <td>14 g</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="meal__hint">Bestellnummer: <strong>C3</strong></p>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- Kontaktbereich -->
+  <section id="kontakt" class="contact" aria-labelledby="kontakt-title">
+    <h2 id="kontakt-title">Kontakt</h2>
+
+    <p>Bestellungen laufen über das Formular. Nach dem Absenden bestätigen wir per WhatsApp oder E-Mail.</p>
+
+    <!-- Weiterleitung zum Bestellformular -->
+    <p><a class="link-strong" href="/html/Bestellung.html">Zum Bestellformular</a></p>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer" aria-label="Footer">
+  <div class="footer__inner">
+    <div class="footer__bottom">
+
+      <!-- Zahlungsarten -->
+      <section class="payments" aria-label="Zahlungsmethoden">
+        <img class="paylogo" src="/bilder/paypal.svg" alt="PayPal">
+        <img class="paylogo" src="/bilder/klarna.svg" alt="Klarna">
+        <img class="paylogo" src="/bilder/googlepay.svg" alt="Google Pay">
+      </section>
+
+      <!-- Copyright -->
+      <p class="copyright">© 2026 Healthy Meals</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
